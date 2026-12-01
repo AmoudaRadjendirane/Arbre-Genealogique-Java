@@ -1,6 +1,6 @@
 # Gestionnaire d'Arbre Généalogique — Java Swing (POO & MVC)
 
-Application de bureau développée en **Java Swing** selon l'architecture **Modèle-Vue-Contrôleur (MVC)** permettant de modéliser, saisir et consulter un arbre généalogique complet (projet universitaire de Programmation Orientée Objet).
+Application de bureau développée en **Java Swing** selon l'architecture **Modèle-Vue-Contrôleur (MVC)** permettant de modéliser, saisir et consulter un arbre généalogique complet (projet universitaire, Licence 2ème année - Programmation Orientée Objet).
 
 ### Aperçu de l'interface (Java Swing)
 <img width="650" alt="Interface Java Swing" src="https://github.com/user-attachments/assets/ae04482f-2fa2-49e2-89d5-6ce902820c51" />
