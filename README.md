@@ -2,7 +2,7 @@
 
 Application de bureau développée en **Java Swing** selon l'architecture **Modèle-Vue-Contrôleur (MVC)** permettant de modéliser, saisir et consulter un arbre généalogique complet (projet universitaire de Programmation Orientée Objet).
 
-<img width="295" height="332" alt="image" src="https://github.com/user-attachments/assets/740534d0-6353-4164-9787-48bd22d0d084" /><img width="286" height="384" alt="image" src="https://github.com/user-attachments/assets/93afef2b-0338-4a8d-9def-b9e4b4f17cc2" /><img width="299" height="247" alt="image" src="https://github.com/user-attachments/assets/4c4d340f-b58b-4963-9dd3-a3a82a8af14e" />
+<img width="295" height="332" alt="image" src="https://github.com/user-attachments/assets/740534d0-6353-4164-9787-48bd22d0d084" />           <img width="286" height="384" alt="image" src="https://github.com/user-attachments/assets/93afef2b-0338-4a8d-9def-b9e4b4f17cc2" /><img width="299" height="247" alt="image" src="https://github.com/user-attachments/assets/4c4d340f-b58b-4963-9dd3-a3a82a8af14e" />
 
 
 
