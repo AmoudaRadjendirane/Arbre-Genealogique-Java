@@ -49,7 +49,7 @@ L'application repose sur un découplage strict entre les trois couches :
 | **Contrôleurs** | `ControleurPrincipal`, `ControleurSaisie`, `ControleurConsultation` | Implémentation de `ActionListener` : interception des clics, validation des formulaires, appels aux méthodes du modèle et rafraîchissement des vues. |
 
 ### Diagramme de classes UML
-<img width="450" alt="Diagramme de classes UML" src="https://github.com/user-attachments/assets/d76694bf-da26-4676-876a-2651fa24d3d2" />[cite: 11]
+<img width="450" alt="Diagramme de classes UML" src="https://github.com/user-attachments/assets/d76694bf-da26-4676-876a-2651fa24d3d2" />
 
 ---
 
